@@ -1,5 +1,7 @@
 # AIO_Control_Modular
 
+> **Archived.** This repository is no longer maintained. The cleaned-up version is here: [OSA-Wavegen-Scope-Control](https://github.com/SamOne25/OSA-Wavegen-Scope-Control)
+
 Modular application to control and synchronize:
 - Oscilloscope
 - Waveform Generator
